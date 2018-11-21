@@ -4,7 +4,8 @@ Random references/notes I think will be useful.
 - [Strings](#strings)
 - [Struct Inheritance](#struct-inheritance)
 
-# Portable C
+# C Related
+## Portable C
 
 **Definition** ([Urbanik](https://web.archive.org/web/20170809062642/http://nicku.org/c-for-engineers/lectures/portable-and-safe-programming-handout.pdf))**.** A "portable program" can be compiled and will run successfully on many different
 (a) compilers,
@@ -18,11 +19,11 @@ with _little or no change_ to the source code. (End of Definition)
 
 From (one of these), I learned about [`perror`](http://man7.org/linux/man-pages/man3/perror.3.html) which appears to be the same as `fprintf(stderr, "%s\n", strerror(errno))` ([SO](https://stackoverflow.com/a/12102357)).
 
-# Strings
+## Strings
 
 - [How to implement strings](http://beza1e1.tuxen.de/strings.html)
 
-# Struct Inheritance
+## Struct Inheritance
 
 Strict aliasing rules denies us the ability to write:
 
@@ -69,3 +70,14 @@ Then casting `(struct bar*)a` works as expected; one just needs to be careful ab
 Emphasis added.
 
 - [Best way to implement struct polymorphism](https://stackoverflow.com/questions/34801992/best-way-to-implement-struct-polymorphism)
+
+# ML
+
+## Type Inference/Checking
+
+Type inference boils down to two steps: (i) constraint generation, (ii) unification. Put slightly differently: setting up equations, then solving them.
+
+- Joshua Dunfield, Neelakantan R. Krishnaswami [Complete and Easy Bidirectional Typechecking for Higher-Rank Polymorphism](https://arxiv.org/abs/1306.6032) 13 pages, plus a small 78 page appendix
+- Luca Cardelli's [Basic Polymorphic Typechecking](http://lucacardelli.name/Papers/BasicTypechecking.pdf), 29 pages
+- Eli Bendersky's [Typechecking](https://eli.thegreenplace.net/2018/type-inference/) (blogpost)
+- Danny Gratzer's [An Explanation of Type Inference for ML/Haskell](https://jozefg.bitbucket.io/posts/2015-02-28-type-inference.html)
