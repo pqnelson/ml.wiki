@@ -61,6 +61,17 @@ Landin's SECD machine was the first "abstract machine" for functional programmin
 - Olivier Danvy [A Rational Deconstruction of Landin's SECD Machine](http://www.brics.dk/RS/03/33/BRICS-RS-03-33.pdf), 32 pages
 - Olivier Danvy, Kevin Millikin [A Rational Deconstruction of Landin's SECD Machine with the J Operator](https://arxiv.org/abs/0811.3231)
 
+### Categorical Abstract Machine
+
+- Ralf Hinze, [The Categorical Abstract Machine: Basics and Enhancements](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.71.3358&rep=rep1&type=pdf), a great "tutorial" introduction focusing on practicalities rather than airy category theoretic presentation
+- Cousineau, Curien, Mauny, [The Categorical Abstract Machine](https://core.ac.uk/download/pdf/82453178.pdf) first introduces the thing
+
+### ZINC Machine
+
+A slight optimization of the CAM.
+
+- X. Leroy, [The ZINC experiment: an economical implementation of the ML language](https://hal.inria.fr/inria-00070049/document)
+
 ### Krivine Machine
 
 - Wouter Swierstra [From Mathematics to Abstract Machine: A formal derivation of an executable Krivine machine](https://arxiv.org/abs/1202.2924)
@@ -68,6 +79,25 @@ Landin's SECD machine was the first "abstract machine" for functional programmin
 ### Warren Abstract Machine
 
 - Brandon Bohrer, Karl Crary [TWAM: A Certifying Abstract Machine for Logic Programs](https://arxiv.org/abs/1801.00471)
+
+### Three Instruction Machine
+
+- Jon Fairbairn, Stuart Wray, [Tim: A simple, lazy abstract machine to execute supercombinators]()
+
+### G-Machine
+
+This has various enhancements, the spineless G-machine and the spineless tagless G-machine (STG-machine for short). From what I understand, the first people who worked on G-machines for graph reduction were:
+
+- Johnsson, T., [Efficient compilation of lazy evaluation](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.47.4238&rep=rep1&type=pdf), and
+- Augustsson, L., "A compiler for Lazy ML" [citation](https://dl.acm.org/citation.cfm?id=802038)
+
+Subsequent reviews and enhancements culminated in the STG:
+
+- RB Kieburtz,
+  [The G-Machine](https://digitalcommons.ohsu.edu/cgi/viewcontent.cgi?article=1134&context=csetech)
+- GL Burn, SL Peyton Jones, JD Robson,
+  [The Spineless G-Machine](https://www.researchgate.net/profile/Simon_Peyton_Jones/publication/234800678_The_spineless_G-machine/links/55db400f08aeb38e8a8b81f1/The-spineless-G-machine.pdf)
+- Simon Peyton-Jones [Implementing lazy functional languages on stock hardware: the Spineless Tagless G-Machine](https://www.microsoft.com/en-us/research/wp-content/uploads/1992/04/spineless-tagless-gmachine.pdf)
 
 # Calling Conventions
 
